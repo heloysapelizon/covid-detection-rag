@@ -1,0 +1,30 @@
+{
+  "description": "Demo-only hand labels for videos outside the thesis sets. Same annotation rules as data/labels/ground_truth.json, but labelled per window so false-positive windows can be counted. Not part of the reported results.",
+  "items": [
+    {
+      "video_id": "1NUQGPqWyiM",
+      "title": "Lower birth rate after vaccination",
+      "label_fake_news": true,
+      "narrative": "fertility_harm+excess_mortality",
+      "confidence": "medium",
+      "flagged_phrase": "the truth is none of them actually needed that injection ... they should never have had that, what you could call an experimental injection ... we're talking about a massive fact, a massive reduction in fertility of the population ... certainly the impact of the rollout of the vaccinations had many, many, you know, very bad results. And one of them was excess mortality",
+      "window_labels": {
+        "transcript": "demo/cache/1NUQGPqWyiM_transcript.json (first 12 min)",
+        "window_words": 140,
+        "stride_words": 70,
+        "n_windows": 26,
+        "pos": [7, 8, 13, 14, 24, 25],
+        "neg": [5, 6, 9, 11, 12, 15, 16, 17, 18, 21, 22],
+        "uncertain": {
+          "1-3": "result of the (real, peer-reviewed) Czech study stated causally",
+          "4": "falling birth rates (true) plus 'population dying out'",
+          "10": "hedged: 'there seems to be a connection'",
+          "19": "eugenics, posed as a hypothesis",
+          "20": "'some kind of negative association', deliberate intent explicitly not claimed",
+          "23": "excess mortality from May 2021, insinuated",
+          "26": "geoengineering, off topic"
+        }
+      }
+    }
+  ]
+}

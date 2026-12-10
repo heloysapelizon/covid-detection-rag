@@ -18,3 +18,9 @@ data/results/**/web_cache_*.tar.gz
 
 # Jupyter
 notebooks/.ipynb_checkpoints/
+
+# Demo: cached runs and local secrets
+demo/cache/*_live.json
+.streamlit/secrets.toml
+demo/.streamlit/secrets.toml
+demo/cache/*_transcript.json
